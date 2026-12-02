@@ -2,7 +2,7 @@
   "meta": {
     "Semester I": "3 Aug - 5 Dec 2026",
     "Semester II": "11 Jan - 8 May 2027",
-    "last_modified": "2026-11-23T23:10:16"
+    "last_modified": "2026-12-02T17:10:12"
   },
   "schedule": [
     {
@@ -2212,6 +2212,20 @@
       ]
     },
     {
+      "Course Code": "CS4354",
+      "Course Title": [
+        "AI Software Engineering Project",
+        "Units = 8"
+      ],
+      "Semester I": [
+        "-"
+      ],
+      "Semester II": [
+        "Muhammad Rizki Aulia Rahman MAULANA",
+        "Grp L1: Thu 10:00-12:00 COM1-0204"
+      ]
+    },
+    {
       "Course Code": "CS4430",
       "Course Title": [
         "Computational Complexity",
@@ -2444,7 +2458,7 @@
       ],
       "Semester II": [
         "Qizhe XIE",
-        "Grp L1: Fri 18:30-20:30 LT18"
+        "Grp L1: Mon 18:30-20:30 UT-AUD2"
       ]
     },
     {
@@ -3228,7 +3242,7 @@
         "LEE Boon Kee",
         "Grp L1: Thu 16:00-18:00 LT11",
         "Grp L2: Thu 16:00-18:00 E-Learn_C",
-        "Exam: 03 MAY 2027 13:00-15:00"
+        "Exam: 03 MAY 2027 13:00-14:30"
       ]
     },
     {
