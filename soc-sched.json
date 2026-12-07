@@ -2,7 +2,7 @@
   "meta": {
     "Semester I": "3 Aug - 5 Dec 2026",
     "Semester II": "11 Jan - 8 May 2027",
-    "last_modified": "2026-12-06T23:10:11"
+    "last_modified": "2026-12-07T23:10:11"
   },
   "schedule": [
     {
@@ -3070,6 +3070,34 @@
       ]
     },
     {
+      "Course Code": "CS6284",
+      "Course Title": [
+        "Topics in Computer Science: Algorithms with predictions",
+        "Units = 4"
+      ],
+      "Semester I": [
+        "-"
+      ],
+      "Semester II": [
+        "Davin CHOO",
+        "Grp L1: Tue 12:00-14:00 COM1-VCRM"
+      ]
+    },
+    {
+      "Course Code": "CS6285",
+      "Course Title": [
+        "Topics in Computer Science: Foundations of AI Alignment",
+        "Units = 4"
+      ],
+      "Semester I": [
+        "-"
+      ],
+      "Semester II": [
+        "XIAO Jiancong",
+        "Grp L1: Mon 14:00-16:00 COM1-VCRM"
+      ]
+    },
+    {
       "Course Code": "FT5002",
       "Course Title": [
         "Digital and AI Transformation in Finance",
@@ -3400,7 +3428,7 @@
     {
       "Course Code": "IS3150",
       "Course Title": [
-        "Digital Media Marketing",
+        "Digital Marketing in the Age of AI",
         "Units = 4"
       ],
       "Semester I": [
@@ -4080,8 +4108,8 @@
     {
       "Course Code": "IT2901",
       "Course Title": [
-        "Thinking and Working with AI Agents",
-        "Units = -"
+        "Thinking and Working with AI Agents: Principles and Practice",
+        "Units = 2"
       ],
       "Semester I": [
         "-"
