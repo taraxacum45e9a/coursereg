@@ -2,7 +2,7 @@
   "meta": {
     "Semester I": "3 Aug - 5 Dec 2026",
     "Semester II": "11 Jan - 8 May 2027",
-    "last_modified": "2026-12-17T17:10:11"
+    "last_modified": "2026-12-18T17:10:09"
   },
   "schedule": [
     {
@@ -2051,7 +2051,7 @@
         "Christian VON DER WETH",
         "Yang YOU",
         "Grp L1: Tue 15:00-18:00 LT19",
-        "Grp L2: Mon 09:00-12:00 LT18",
+        "Grp L2: Fri 18:30-21:30 LT18",
         "Exam: 30 APR 2027 14:30-16:30"
       ]
     },
@@ -3024,7 +3024,8 @@
         "Grp L1: Mon 14:00-16:00 COM1-VCRM"
       ],
       "Semester II": [
-        "ZHANG Yuxuan"
+        "ZHANG Yuxuan",
+        "Grp L1: Fri 10:00-12:00 COM1-VCRM"
       ]
     },
     {
@@ -4130,7 +4131,8 @@
         "-"
       ],
       "Semester II": [
-        "SOW Jin Sze, Samantha"
+        "SOW Jin Sze, Samantha",
+        "Grp L1:  -"
       ]
     },
     {
