@@ -2,7 +2,7 @@
   "meta": {
     "Semester I": "3 Aug - 5 Dec 2026",
     "Semester II": "11 Jan - 8 May 2027",
-    "last_modified": "2026-12-22T23:10:10"
+    "last_modified": "2026-12-23T15:10:12"
   },
   "schedule": [
     {
@@ -2486,7 +2486,8 @@
         "-"
       ],
       "Semester II": [
-        "LI Wei"
+        "LI Wei",
+        "Grp L1: Mon 19:00-21:00 COM1-0204"
       ]
     },
     {
