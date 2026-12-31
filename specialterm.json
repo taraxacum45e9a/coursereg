@@ -2,7 +2,7 @@
   "meta": {
     "Special Term (Part I)": "10 May - 19 Jun 2027",
     "Special Term (Part II)": "21 Jun - 31 Jul 2027",
-    "last_modified": "2026-12-29T18:15:04"
+    "last_modified": "2026-12-31T09:15:04"
   },
   "schedule": [
     {
@@ -15,8 +15,8 @@
         "-"
       ],
       "Special Term (Part II)": [
-        "Grp S1: Mon 18:00-20:00 LT14",
-        "Mon 10:00-12:00 LT14"
+        "Grp S1: Mon 10:00-12:00 LT18",
+        "Tue 10:00-12:00 LT18"
       ]
     },
     {
